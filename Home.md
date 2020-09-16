@@ -10,11 +10,13 @@ When "designing" ( i kinda refuse to use that word ) the SPCHT Format i had some
 
 There are multiple key-types that use more than one value, while stuff like `field` or `type` are straight forward, other thinks need additional data. Mapping for example, the map itself is of course a dictionary, a key-value definition. But there are also some config informations and in the end everything falls under the definition of "map", i went for keys like `mapping` and `mapping_setting`, while a nested dictionary might have done the trick. I am quite unsure about this still, maybe a nested style like
 ```json
-{ 'mapping': { 
-              map: {...},
-              settings: {...},
-              ref: '../../file.json'
-             }
+{ 'mapping': 
+   { 
+       map: {...},
+       settings: {...},
+       ref: '../../file.json'
+   }
+}
 ```
 Would have been a lot more elegant, on the other hand it creates endless nesting (and the potential in this case to link more than one referenced file.
 
